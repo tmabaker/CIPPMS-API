@@ -53,7 +53,8 @@ Function Invoke-EditEquipmentMailbox {
     $CalendarProperties = @(
         'AllowConflicts', 'AllowRecurringMeetings', 'BookingWindowInDays',
         'MaximumDurationInMinutes', 'ProcessExternalMeetingMessages',
-        'ForwardRequestsToDelegates', 'ScheduleOnlyDuringWorkHours', 'AutomateProcessing'
+        'ForwardRequestsToDelegates', 'ScheduleOnlyDuringWorkHours', 'AutomateProcessing',
+        'EnforceSchedulingHorizon'
     )
 
     foreach ($prop in $CalendarProperties) {
